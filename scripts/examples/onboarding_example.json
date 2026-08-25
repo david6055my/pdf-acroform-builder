@@ -1,0 +1,42 @@
+{
+  "title": "New Employee Onboarding Form",
+  "icon": "clipboard",
+  "subtitle": "People Ops · Complete within first 3 working days",
+  "page_size": "A4",
+  "margin": 56,
+  "sections": [
+    {
+      "title": "Personal Information",
+      "icon": "user",
+      "fields": [
+        {"type": "text", "name": "full_name", "label": "Full name", "required": true},
+        {"type": "text", "name": "work_email", "label": "Work email", "required": true, "hint": "Format: firstname.lastname@acme.com"},
+        {"type": "text", "name": "phone", "label": "Mobile number"},
+        {"type": "dropdown", "name": "office", "label": "Office location", "options": ["Kuala Lumpur HQ", "Penang", "Singapore", "Remote"], "required": true},
+        {"type": "textarea", "name": "home_address", "label": "Home address", "rows": 2}
+      ]
+    },
+    {
+      "title": "Equipment & Access",
+      "icon": "briefcase",
+      "fields": [
+        {"type": "radio", "name": "laptop", "label": "Laptop preference", "options": ["MacBook Pro 14\"", "MacBook Air 13\"", "Dell Latitude", "Lenovo ThinkPad"], "required": true},
+        {"type": "checkbox", "name": "dock_monitor", "label": "Docking station + 2 monitors"},
+        {"type": "checkbox", "name": "vpn_access", "label": "VPN access requested"},
+        {"type": "checkbox", "name": "github_access", "label": "GitHub org invite"},
+        {"type": "date", "name": "start_date", "label": "Start date", "required": true},
+        {"type": "text", "name": "emergency_contact", "label": "Emergency contact (name · phone)"}
+      ]
+    },
+    {
+      "title": "Acknowledgements",
+      "icon": "shield",
+      "fields": [
+        {"type": "checkbox", "name": "policy_read", "label": "I have read the Employee Handbook and IT Security Policy", "required": true},
+        {"type": "checkbox", "name": "consent_data", "label": "I consent to the processing of my personal data for HR administration"},
+        {"type": "textarea", "name": "notes", "label": "Notes for People Ops", "rows": 3}
+      ]
+    }
+  ],
+  "footer": "Acme Corp · People Ops · HR-ONB-2026 · rev 1.0"
+}
